@@ -1,0 +1,11 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+عزل أسطح,yes,23828,keep_existing_primary,publish,roof-insulation-ahsa,شركة عزل الأسطح بالأحساء,عزل أسطح في الأحساء,roof-insulation-ahsa,Primary Ahsa roof insulation page 23828 retained (شركة عزل الأسطح بالأحساء); same search intent — no new عزل أسطح draft.,Do not edit/delete/redirect 23828 in this batch.
+عزل أسطح مائي,no,,create_draft,,,,عزل أسطح مائي في الأحساء,waterproof-roof-insulation-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل أسطح حراري,no,,create_draft,,,,عزل أسطح حراري في الأحساء,thermal-roof-insulation-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل فوم,no,,create_draft,,,,عزل فوم في الأحساء,foam-insulation-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل شينكو,no,,create_draft,,,,عزل شينكو في الأحساء,shinko-insulation-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل خزانات المياه,no,,create_draft,,,,عزل خزانات المياه في الأحساء,water-tank-insulation-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل حمامات,no,,create_draft,,,,عزل حمامات في الأحساء,bathroom-waterproofing-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل مسابح,no,,create_draft,,,,عزل مسابح في الأحساء,pool-waterproofing-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل بدرومات,no,,create_draft,,,,عزل بدرومات في الأحساء,basement-waterproofing-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
+عزل مائي للمباني,no,,create_draft,,,,عزل مائي للمباني في الأحساء,building-waterproofing-ahsa,,Missing specialized Ahsa waterproof/thermal service page; draft only.
