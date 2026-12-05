@@ -1,0 +1,12 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+صيانة مكيفات,no,,create_draft,,,,صيانة مكيفات في الأحساء,ac-maintenance-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+تنظيف وغسيل مكيفات,yes,23826,keep_existing_primary,publish,ac-cleaning-washing-ahsa,شركة غسيل وتنظيف المكيفات بالأحساء,غسيل وتنظيف المكيفات في الأحساء,ac-cleaning-washing-ahsa,Primary Ahsa AC wash/clean page 23826 retained (شركة غسيل وتنظيف المكيفات بالأحساء); same search intent — no new تنظيف/غسيل draft.,Do not edit/delete/redirect 23826 in this batch.
+تركيب مكيفات,no,,create_draft,,,,تركيب مكيفات في الأحساء,ac-installation-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+فك وتركيب مكيفات,no,,create_draft,,,,فك وتركيب مكيفات في الأحساء,ac-removal-installation-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+تعبئة فريون,no,,create_draft,,,,تعبئة فريون في الأحساء,ac-freon-refill-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+إصلاح مكيفات,no,,create_draft,,,,إصلاح مكيفات في الأحساء,ac-repair-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+صيانة سبليت,no,,create_draft,,,,صيانة سبليت في الأحساء,split-ac-maintenance-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+شباك,no,,create_draft,,,,مكيفات شباك في الأحساء,window-ac-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+مركزية,no,,create_draft,,,,مكيفات مركزية في الأحساء,central-ac-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+تأسيس وتمديدات التكييف,no,,create_draft,,,,تأسيس وتمديدات التكييف في الأحساء,ac-ducting-installation-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
+تنظيف مجاري الهواء,no,,create_draft,,,,تنظيف مجاري الهواء في الأحساء,air-duct-cleaning-ahsa,,Missing specialized Ahsa AC/cooling service page; draft only.
