@@ -1,0 +1,20 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+تنظيف منازل,yes,23825,keep_existing_primary,publish,home-cleaning-ahsa,شركة تنظيف المنازل بالأحساء,تنظيف منازل في الأحساء,home-cleaning-ahsa,Primary Ahsa home-cleaning page 23825 retained (شركة تنظيف المنازل بالأحساء); no new تنظيف منازل draft.,Do not edit/delete/redirect 23825 in this batch.
+تنظيف فلل,no,,create_draft,,,,تنظيف فلل في الأحساء,villa-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف شقق,no,,create_draft,,,,تنظيف شقق في الأحساء,apartment-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف مجالس,no,,create_draft,,,,تنظيف مجالس في الأحساء,majlis-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف كنب,no,,create_draft,,,,تنظيف كنب في الأحساء,sofa-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف سجاد وموكيت,no,,create_draft,,,,تنظيف سجاد وموكيت في الأحساء,carpet-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف بالبخار,no,,create_draft,,,,تنظيف بالبخار في الأحساء,steam-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف خزانات,no,,create_draft,,,,تنظيف خزانات في الأحساء,water-tank-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف واجهات المباني,no,,create_draft,,,,تنظيف واجهات المباني في الأحساء,building-facade-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف واجهات زجاجية,no,,create_draft,,,,تنظيف واجهات زجاجية في الأحساء,glass-facade-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف بعد البناء والتشطيب,no,,create_draft,,,,تنظيف بعد البناء والتشطيب في الأحساء,post-construction-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف مطابخ,no,,create_draft,,,,تنظيف مطابخ في الأحساء,kitchen-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف حمامات,no,,create_draft,,,,تنظيف حمامات في الأحساء,bathroom-deep-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف مراتب,no,,create_draft,,,,تنظيف مراتب في الأحساء,mattress-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف ستائر,no,,create_draft,,,,تنظيف ستائر في الأحساء,curtain-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+جلي رخام,no,,create_draft,,,,جلي رخام في الأحساء,marble-polishing-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+جلي بلاط,no,,create_draft,,,,جلي بلاط في الأحساء,tile-polishing-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف وتعقيم المنازل,no,,create_draft,,,,تنظيف وتعقيم المنازل في الأحساء,home-cleaning-disinfection-ahsa,,Missing specialized Ahsa cleaning page; draft only.
+تنظيف المداخن والشفاطات,no,,create_draft,,,,تنظيف المداخن والشفاطات في الأحساء,chimney-hood-cleaning-ahsa,,Missing specialized Ahsa cleaning page; draft only.
