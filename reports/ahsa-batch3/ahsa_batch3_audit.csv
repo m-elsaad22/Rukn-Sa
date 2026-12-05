@@ -1,0 +1,12 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+عزل صوت,no,,create_draft,,,,عزل صوت في الأحساء,soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الجدران,no,,create_draft,,,,عزل صوت الجدران في الأحساء,wall-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الغرف,no,,create_draft,,,,عزل صوت الغرف في الأحساء,room-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الأسقف,no,,create_draft,,,,عزل صوت الأسقف في الأحساء,ceiling-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الأرضيات,no,,create_draft,,,,عزل صوت الأرضيات في الأحساء,floor-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت النوافذ والأبواب,no,,create_draft,,,,عزل صوت النوافذ والأبواب في الأحساء,window-door-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الشقق,no,,create_draft,,,,عزل صوت الشقق في الأحساء,apartment-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل صوت الاستوديوهات,no,,create_draft,,,,عزل صوت الاستوديوهات في الأحساء,studio-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+عزل غرف المولدات,no,,create_draft,,,,عزل غرف المولدات في الأحساء,generator-room-soundproofing-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+تركيب ألواح عزل الصوت,no,,create_draft,,,,تركيب ألواح عزل الصوت في الأحساء,soundproofing-panels-installation-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
+معالجة الضوضاء الخارجية,no,,create_draft,,,,معالجة الضوضاء الخارجية في الأحساء,external-noise-treatment-ahsa,,Missing specialized Ahsa sound-insulation service page; draft only.
