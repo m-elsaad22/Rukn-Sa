@@ -1,0 +1,17 @@
+{
+  "auth_user": "cursor",
+  "drafted": 10,
+  "skipped": 1,
+  "word_counts": {
+    "ac-maintenance-ahsa": 365,
+    "ac-installation-ahsa": 312,
+    "ac-removal-installation-ahsa": 304,
+    "ac-freon-refill-ahsa": 293,
+    "ac-repair-ahsa": 289,
+    "split-ac-maintenance-ahsa": 288,
+    "window-ac-ahsa": 285,
+    "central-ac-ahsa": 286,
+    "ac-ducting-installation-ahsa": 293,
+    "air-duct-cleaning-ahsa": 285
+  }
+}
