@@ -1,0 +1,22 @@
+{
+  "auth_user": "cursor",
+  "drafted": 15,
+  "skipped": 0,
+  "word_counts": {
+    "home-plumber-ahsa": 459,
+    "plumbing-maintenance-ahsa": 373,
+    "drain-cleaning-ahsa": 388,
+    "sink-drain-cleaning-ahsa": 320,
+    "bathroom-drain-cleaning-ahsa": 324,
+    "kitchen-drain-cleaning-ahsa": 309,
+    "septic-tank-pumping-ahsa": 316,
+    "septic-tank-cleaning-ahsa": 294,
+    "water-pipe-repair-ahsa": 314,
+    "sanitary-fixtures-installation-ahsa": 288,
+    "water-heater-install-maintain-ahsa": 327,
+    "water-pump-installation-ahsa": 293,
+    "water-pump-maintenance-ahsa": 291,
+    "water-filter-installation-ahsa": 300,
+    "sewage-network-maintenance-ahsa": 324
+  }
+}
