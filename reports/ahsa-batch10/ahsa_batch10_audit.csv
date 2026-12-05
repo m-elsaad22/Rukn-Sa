@@ -1,0 +1,20 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+ترميم منازل,no,,create_draft,,,,ترميم منازل في الأحساء,home-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+ترميم فلل,no,,create_draft,,,,ترميم فلل في الأحساء,villa-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+ترميم شقق,no,,create_draft,,,,ترميم شقق في الأحساء,apartment-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+ترميم حمامات,no,,create_draft,,,,ترميم حمامات في الأحساء,bathroom-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+ترميم مطابخ,no,,create_draft,,,,ترميم مطابخ في الأحساء,kitchen-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+ترميم واجهات,no,,create_draft,,,,ترميم واجهات في الأحساء,facade-renovation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+صيانة مباني,no,,create_draft,,,,صيانة مباني في الأحساء,building-maintenance-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+معالجة شروخ,no,,create_draft,,,,معالجة شروخ في الأحساء,crack-repair-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+معالجة تشققات,no,,create_draft,,,,معالجة تشققات في الأحساء,hairline-crack-repair-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+دهانات داخلية,no,,create_draft,,,,دهانات داخلية في الأحساء,interior-painting-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+دهانات خارجية,no,,create_draft,,,,دهانات خارجية في الأحساء,exterior-painting-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+دهانات ديكورية,no,,create_draft,,,,دهانات ديكورية في الأحساء,decorative-painting-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب جبس,no,,create_draft,,,,تركيب جبس في الأحساء,gypsum-board-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب سيراميك,no,,create_draft,,,,تركيب سيراميك في الأحساء,ceramic-installation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب بلاط,no,,create_draft,,,,تركيب بلاط في الأحساء,tile-installation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب رخام,no,,create_draft,,,,تركيب رخام في الأحساء,marble-installation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب ورق جدران,no,,create_draft,,,,تركيب ورق جدران في الأحساء,wallpaper-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تشطيب,no,,create_draft,,,,تشطيب منازل في الأحساء,home-finishing-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.
+تركيب أرضيات,no,,create_draft,,,,تركيب أرضيات في الأحساء,flooring-installation-ahsa,,Missing Ahsa renovation/finish page; draft only ≥1500 words.

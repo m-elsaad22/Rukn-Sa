@@ -1,0 +1,28 @@
+{
+  "auth_user": "cursor",
+  "drafted": 19,
+  "skipped": 0,
+  "word_counts": {
+    "home-renovation-ahsa": 1568,
+    "villa-renovation-ahsa": 1550,
+    "apartment-renovation-ahsa": 1570,
+    "bathroom-renovation-ahsa": 1581,
+    "kitchen-renovation-ahsa": 1576,
+    "facade-renovation-ahsa": 1570,
+    "building-maintenance-ahsa": 1580,
+    "crack-repair-ahsa": 1561,
+    "hairline-crack-repair-ahsa": 1563,
+    "interior-painting-ahsa": 1583,
+    "exterior-painting-ahsa": 1560,
+    "decorative-painting-ahsa": 1552,
+    "gypsum-board-ahsa": 1563,
+    "ceramic-installation-ahsa": 1580,
+    "tile-installation-ahsa": 1569,
+    "marble-installation-ahsa": 1563,
+    "wallpaper-ahsa": 1575,
+    "home-finishing-ahsa": 1578,
+    "flooring-installation-ahsa": 1560
+  },
+  "min_words": 1550,
+  "max_words": 1583
+}
