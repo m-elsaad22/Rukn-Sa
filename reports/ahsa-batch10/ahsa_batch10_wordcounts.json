@@ -1,0 +1,21 @@
+{
+  "home_reno": 1568,
+  "villa_reno": 1550,
+  "apt_reno": 1570,
+  "bath_reno": 1581,
+  "kit_reno": 1576,
+  "facade_reno": 1570,
+  "bldg_maint": 1580,
+  "cracks_wide": 1561,
+  "cracks_fine": 1563,
+  "paint_in": 1583,
+  "paint_out": 1560,
+  "paint_deco": 1552,
+  "gypsum": 1563,
+  "ceramic": 1580,
+  "tile": 1569,
+  "marble": 1563,
+  "wallpaper": 1575,
+  "finishing": 1578,
+  "flooring": 1560
+}
