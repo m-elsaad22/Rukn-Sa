@@ -1,0 +1,112 @@
+{
+  "auth_user": "cursor",
+  "audited": 8,
+  "create_draft": 8,
+  "skipped": 0,
+  "rows": [
+    {
+      "service": "نقل عفش",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "نقل عفش في الأحساء",
+      "proposed_slug": "furniture-moving-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "نقل عفش منازل وفلل",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "نقل عفش منازل وفلل في الأحساء",
+      "proposed_slug": "villa-house-moving-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "نقل عفش شقق",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "نقل عفش شقق في الأحساء",
+      "proposed_slug": "apartment-moving-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "نقل عفش بين المدن",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "نقل عفش بين المدن من الأحساء",
+      "proposed_slug": "intercity-moving-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "فك وتركيب الأثاث",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "فك وتركيب الأثاث في الأحساء",
+      "proposed_slug": "furniture-disassembly-assembly-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "تغليف الأثاث",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "تغليف الأثاث في الأحساء",
+      "proposed_slug": "furniture-packing-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "تخزين الأثاث",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "تخزين الأثاث في الأحساء",
+      "proposed_slug": "furniture-storage-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    },
+    {
+      "service": "نقل مكاتب وشركات",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "نقل مكاتب وشركات في الأحساء",
+      "proposed_slug": "office-company-moving-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa moving page; draft only ≥1500 words."
+    }
+  ]
+}

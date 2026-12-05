@@ -1,0 +1,9 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+نقل عفش,no,,create_draft,,,,نقل عفش في الأحساء,furniture-moving-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+نقل عفش منازل وفلل,no,,create_draft,,,,نقل عفش منازل وفلل في الأحساء,villa-house-moving-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+نقل عفش شقق,no,,create_draft,,,,نقل عفش شقق في الأحساء,apartment-moving-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+نقل عفش بين المدن,no,,create_draft,,,,نقل عفش بين المدن من الأحساء,intercity-moving-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+فك وتركيب الأثاث,no,,create_draft,,,,فك وتركيب الأثاث في الأحساء,furniture-disassembly-assembly-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+تغليف الأثاث,no,,create_draft,,,,تغليف الأثاث في الأحساء,furniture-packing-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+تخزين الأثاث,no,,create_draft,,,,تخزين الأثاث في الأحساء,furniture-storage-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.
+نقل مكاتب وشركات,no,,create_draft,,,,نقل مكاتب وشركات في الأحساء,office-company-moving-ahsa,,Missing Ahsa moving page; draft only ≥1500 words.

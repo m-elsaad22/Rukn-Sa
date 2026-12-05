@@ -1,0 +1,17 @@
+{
+  "auth_user": "cursor",
+  "drafted": 8,
+  "skipped": 0,
+  "word_counts": {
+    "furniture-moving-ahsa": 1618,
+    "villa-house-moving-ahsa": 1659,
+    "apartment-moving-ahsa": 1612,
+    "intercity-moving-ahsa": 1648,
+    "furniture-disassembly-assembly-ahsa": 1614,
+    "furniture-packing-ahsa": 1564,
+    "furniture-storage-ahsa": 1581,
+    "office-company-moving-ahsa": 1555
+  },
+  "min_words": 1555,
+  "max_words": 1659
+}
