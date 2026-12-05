@@ -1,0 +1,25 @@
+{
+  "auth_user": "cursor",
+  "drafted": 16,
+  "skipped": 0,
+  "word_counts": {
+    "carpenter-furniture-ahsa": 1624,
+    "home-carpenter-ahsa": 1574,
+    "wooden-doors-installation-ahsa": 1604,
+    "wooden-doors-maintenance-ahsa": 1615,
+    "kitchen-installation-ahsa": 1575,
+    "custom-cabinets-ahsa": 1589,
+    "wardrobes-installation-ahsa": 1559,
+    "wooden-furniture-repair-ahsa": 1589,
+    "windows-installation-ahsa": 1786,
+    "aluminum-doors-installation-ahsa": 1762,
+    "aluminum-installation-ahsa": 1752,
+    "glass-installation-ahsa": 1759,
+    "tempered-glass-installation-ahsa": 1813,
+    "glass-partitions-ahsa": 1825,
+    "automatic-doors-maintenance-ahsa": 1777,
+    "blacksmith-doors-windows-ahsa": 1800
+  },
+  "min_words": 1559,
+  "max_words": 1825
+}
