@@ -1,0 +1,21 @@
+Loading terms…
+  cities=66 categories=90
+Fetching posts…
+  posts=1867 publish=1727 draft=140
+wrote /agent/repos/Rukn-Sa/reports/sa-taxonomy/sa_taxonomy_audit_before.csv
+Ensuring CREATE_CATS…
+Planning…
+wrote /agent/repos/Rukn-Sa/reports/sa-taxonomy/sa_taxonomy_changes.csv
+need_update=0 unclear=9 created_planned=0
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_audit_before.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_changes.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_created_terms.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_final_report.md
+done {
+  "scanned": 1867,
+  "updated": 0,
+  "terms_created": 0,
+  "unclear": 9,
+  "errors": 0,
+  "phase": "inventory"
+}

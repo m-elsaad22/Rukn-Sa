@@ -1,0 +1,26 @@
+Loading terms…
+cities=66 cats=90 create_leaves=10
+Fetching posts…
+posts=1867
+Planning…
+need_update=52 unclear=9
+Applying with 4 workers…
+  progress 50/52 ok=50 err=0 1.1/s
+  progress 52/52 ok=52 err=0 1.2/s
+Rescan…
+new posts=0
+Final recount…
+still_need=3 unclear=9 updated_attempts=52 errors=0
+Second pass 3…
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_audit_before.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_changes.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_created_terms.csv
+synced /cursor/stores/bc-64c23f33-0042-4da8-b945-442fb8d0b9d8/docs/sa_taxonomy_final_report.md
+done {
+  "scanned": 1867,
+  "updated": 55,
+  "still_need": 3,
+  "errors": 0,
+  "unclear": 9,
+  "terms_created": 54
+}
