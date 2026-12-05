@@ -1,0 +1,25 @@
+{
+  "auth_user": "cursor",
+  "drafted": 18,
+  "skipped": 1,
+  "word_counts": {
+    "villa-cleaning-ahsa": 291,
+    "apartment-cleaning-ahsa": 242,
+    "majlis-cleaning-ahsa": 238,
+    "sofa-cleaning-ahsa": 242,
+    "carpet-cleaning-ahsa": 236,
+    "steam-cleaning-ahsa": 237,
+    "water-tank-cleaning-ahsa": 233,
+    "building-facade-cleaning-ahsa": 224,
+    "glass-facade-cleaning-ahsa": 217,
+    "post-construction-cleaning-ahsa": 238,
+    "kitchen-cleaning-ahsa": 231,
+    "bathroom-deep-cleaning-ahsa": 233,
+    "mattress-cleaning-ahsa": 224,
+    "curtain-cleaning-ahsa": 213,
+    "marble-polishing-ahsa": 222,
+    "tile-polishing-ahsa": 220,
+    "home-cleaning-disinfection-ahsa": 248,
+    "chimney-hood-cleaning-ahsa": 237
+  }
+}
