@@ -1,0 +1,14 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+مكافحة حشرات,yes,23827,keep_existing_primary,publish,pest-control-ahsa,شركة مكافحة الحشرات بالأحساء,مكافحة حشرات في الأحساء,pest-control-ahsa,Primary Ahsa general pest page 23827 retained (شركة مكافحة الحشرات بالأحساء); no new general مكافحة حشرات draft.,Do not edit/delete/redirect 23827 in this batch.
+رش مبيدات,yes,24232,create_draft,draft,pesticide-spraying-ahsa,رش مبيدات في الأحساء,رش مبيدات في الأحساء,pesticide-spraying-ahsa,Same-title draft already present; reuse without body edit,Complete Rank Math only; do not rewrite body.
+صراصير,yes,24233,create_draft,draft,cockroach-control-ahsa,مكافحة الصراصير في الأحساء,مكافحة الصراصير في الأحساء,cockroach-control-ahsa,Same-title draft already present; reuse without body edit,Complete Rank Math only; do not rewrite body.
+نمل أبيض,no,,create_draft,,,,مكافحة النمل الأبيض في الأحساء,termite-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+نمل,no,,create_draft,,,,مكافحة النمل في الأحساء,ant-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+بق,no,,create_draft,,,,مكافحة بق الفراش في الأحساء,bed-bug-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+فئران وقوارض,no,,create_draft,,,,مكافحة الفئران والقوارض في الأحساء,rodent-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+ناموس وبعوض,no,,create_draft,,,,مكافحة الناموس والبعوض في الأحساء,mosquito-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+ذباب,no,,create_draft,,,,مكافحة الذباب في الأحساء,fly-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+عناكب,no,,create_draft,,,,مكافحة العناكب في الأحساء,spider-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+عقارب,no,,create_draft,,,,مكافحة العقارب في الأحساء,scorpion-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+ثعابين,no,,create_draft,,,,مكافحة الثعابين في الأحساء,snake-control-ahsa,,Missing specialized Ahsa pest page; draft only.
+حمام وطيور,no,,create_draft,,,,مكافحة الحمام والطيور في الأحساء,pigeon-bird-control-ahsa,,Missing specialized Ahsa pest page; draft only.
