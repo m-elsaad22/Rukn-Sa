@@ -1,0 +1,21 @@
+﻿service,exists,post_id,decision,existing_status,existing_slug,existing_title,focus_keyword,proposed_slug,match_reason,notes
+تركيب مظلات,no,,create_draft,,,,تركيب مظلات في الأحساء,awnings-installation-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب سواتر,no,,create_draft,,,,تركيب سواتر في الأحساء,fences-screens-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب برجولات,no,,create_draft,,,,تركيب برجولات في الأحساء,pergola-installation-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب عرائش خشبية,no,,create_draft,,,,تركيب عرائش خشبية في الأحساء,wooden-arbor-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب هنجر,no,,create_draft,,,,تركيب هنجر في الأحساء,hangar-installation-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+بناء أسوار طابوق,no,,create_draft,,,,بناء أسوار طابوق في الأحساء,block-fences-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تنسيق حدائق,no,,create_draft,,,,تنسيق حدائق في الأحساء,landscaping-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب عشب صناعي,no,,create_draft,,,,تركيب عشب صناعي في الأحساء,artificial-grass-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب عشب جداري,no,,create_draft,,,,تركيب عشب جداري في الأحساء,grass-wall-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+إنشاء جلسات حدائق,no,,create_draft,,,,إنشاء جلسات حدائق في الأحساء,garden-seating-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب شلالات اصطناعية,no,,create_draft,,,,تركيب شلالات اصطناعية في الأحساء,artificial-waterfall-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تركيب نوافير جدارية,no,,create_draft,,,,تركيب نوافير جدارية في الأحساء,wall-fountain-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+قص عشب طبيعي,no,,create_draft,,,,قص عشب طبيعي في الأحساء,natural-grass-cutting-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تنظيف حدائق,no,,create_draft,,,,تنظيف حدائق في الأحساء,garden-cleaning-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تصميم حدائق أسطح,no,,create_draft,,,,تصميم حدائق أسطح في الأحساء,roof-garden-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+تنظيف مسابح,no,,create_draft,,,,تنظيف مسابح في الأحساء,pool-cleaning-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+صيانة مسابح,no,,create_draft,,,,صيانة مسابح في الأحساء,pool-maintenance-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+مضخات المسابح,no,,create_draft,,,,مضخات المسابح في الأحساء,pool-pumps-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+فلاتر المسابح,no,,create_draft,,,,فلاتر المسابح في الأحساء,pool-filters-ahsa,,Missing Ahsa outdoor/garden/pool page; draft only ≥1500 words.
+عزل مسابح,yes,24175,skip_duplicate_intent,draft,pool-waterproofing-ahsa,عزل مسابح في الأحساء,عزل مسابح في الأحساء,pool-waterproofing-ahsa,Same intent already drafted in batch 2 (pool-waterproofing-ahsa),Do not create a second عزل مسابح page.
