@@ -1,0 +1,19 @@
+{
+  "auth_user": "cursor",
+  "drafted": 12,
+  "skipped": 1,
+  "word_counts": {
+    "pesticide-spraying-ahsa": 293,
+    "cockroach-control-ahsa": 258,
+    "termite-control-ahsa": 249,
+    "ant-control-ahsa": 244,
+    "bed-bug-control-ahsa": 244,
+    "rodent-control-ahsa": 241,
+    "mosquito-control-ahsa": 248,
+    "fly-control-ahsa": 241,
+    "spider-control-ahsa": 241,
+    "scorpion-control-ahsa": 242,
+    "snake-control-ahsa": 239,
+    "pigeon-bird-control-ahsa": 243
+  }
+}
