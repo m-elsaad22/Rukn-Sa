@@ -132,6 +132,15 @@ def create_draft(
     return data
 
 
+def update_draft(post_id: int, content: str, title: Optional[str] = None) -> dict:
+    """Update draft content in place; never changes status to publish."""
+    body: Dict[str, Any] = {"content": content, "status": "draft"}
+    if title:
+        body["title"] = title
+    data, _ = request("POST", f"/wp/v2/posts/{post_id}", body=body)
+    return data
+
+
 def update_rank_math(post_id: int, meta: Dict[str, Any]) -> Any:
     payload = {
         "objectType": "post",

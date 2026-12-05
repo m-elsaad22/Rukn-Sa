@@ -1,19 +1,21 @@
 {
   "auth_user": "cursor",
-  "drafted": 12,
+  "expanded": 12,
   "skipped": 1,
   "word_counts": {
-    "pesticide-spraying-ahsa": 293,
-    "cockroach-control-ahsa": 258,
-    "termite-control-ahsa": 249,
-    "ant-control-ahsa": 244,
-    "bed-bug-control-ahsa": 244,
-    "rodent-control-ahsa": 241,
-    "mosquito-control-ahsa": 248,
-    "fly-control-ahsa": 241,
-    "spider-control-ahsa": 241,
-    "scorpion-control-ahsa": 242,
-    "snake-control-ahsa": 239,
-    "pigeon-bird-control-ahsa": 243
-  }
+    "pesticide-spraying-ahsa": 1710,
+    "cockroach-control-ahsa": 1624,
+    "termite-control-ahsa": 1612,
+    "ant-control-ahsa": 1582,
+    "bed-bug-control-ahsa": 1587,
+    "rodent-control-ahsa": 1550,
+    "mosquito-control-ahsa": 1569,
+    "fly-control-ahsa": 1579,
+    "spider-control-ahsa": 1553,
+    "scorpion-control-ahsa": 1568,
+    "snake-control-ahsa": 1574,
+    "pigeon-bird-control-ahsa": 1574
+  },
+  "min_words": 1550,
+  "max_words": 1710
 }
