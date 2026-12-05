@@ -1,0 +1,28 @@
+{
+  "auth_user": "cursor",
+  "drafted": 19,
+  "skipped": 1,
+  "word_counts": {
+    "awnings-installation-ahsa": 1737,
+    "fences-screens-ahsa": 1696,
+    "pergola-installation-ahsa": 1670,
+    "wooden-arbor-ahsa": 1695,
+    "hangar-installation-ahsa": 1655,
+    "block-fences-ahsa": 1690,
+    "landscaping-ahsa": 1646,
+    "artificial-grass-ahsa": 1671,
+    "grass-wall-ahsa": 1679,
+    "garden-seating-ahsa": 1707,
+    "artificial-waterfall-ahsa": 1705,
+    "wall-fountain-ahsa": 1693,
+    "natural-grass-cutting-ahsa": 1712,
+    "garden-cleaning-ahsa": 1640,
+    "roof-garden-ahsa": 1698,
+    "pool-cleaning-ahsa": 1699,
+    "pool-maintenance-ahsa": 1659,
+    "pool-pumps-ahsa": 1651,
+    "pool-filters-ahsa": 1672
+  },
+  "min_words": 1640,
+  "max_words": 1737
+}
