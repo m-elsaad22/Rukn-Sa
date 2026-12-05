@@ -1,0 +1,1 @@
+# Ahsa batch 8 — electrical / lighting / systems (RSCA-16)\n\nDraft-only WordPress posts (≥1500 Arabic words). See `ahsa_batch8_final_report.md`.\n

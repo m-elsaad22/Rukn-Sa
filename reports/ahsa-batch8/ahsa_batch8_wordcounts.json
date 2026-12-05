@@ -1,0 +1,12 @@
+{
+  "electrician": 1799,
+  "wiring": 1768,
+  "maint": 1761,
+  "fault": 1778,
+  "short": 1758,
+  "lighting": 1723,
+  "outlets": 1737,
+  "panel": 1710,
+  "cctv": 1735,
+  "alarm": 1705
+}

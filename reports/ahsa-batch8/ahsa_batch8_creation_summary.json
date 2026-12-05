@@ -1,0 +1,19 @@
+{
+  "auth_user": "cursor",
+  "drafted": 10,
+  "skipped": 0,
+  "word_counts": {
+    "home-electrician-ahsa": 1799,
+    "electrical-wiring-ahsa": 1768,
+    "home-electrical-maintenance-ahsa": 1761,
+    "electrical-fault-repair-ahsa": 1778,
+    "electrical-short-circuit-detection-ahsa": 1758,
+    "lighting-chandelier-installation-ahsa": 1723,
+    "switches-outlets-installation-ahsa": 1737,
+    "electrical-panel-maintenance-ahsa": 1710,
+    "cctv-camera-installation-ahsa": 1735,
+    "alarm-system-installation-ahsa": 1705
+  },
+  "min_words": 1705,
+  "max_words": 1799
+}
