@@ -1,0 +1,99 @@
+{
+  "auth_user": "cursor",
+  "audited": 7,
+  "create_draft": 7,
+  "skipped": 0,
+  "rows": [
+    {
+      "service": "صيانة الأجهزة الكهربائية",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة الأجهزة الكهربائية في الأحساء",
+      "proposed_slug": "appliance-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة غسالات",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة غسالات في الأحساء",
+      "proposed_slug": "washer-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة ثلاجات",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة ثلاجات في الأحساء",
+      "proposed_slug": "fridge-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة ميكروويف",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة ميكروويف في الأحساء",
+      "proposed_slug": "microwave-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة أفران",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة أفران في الأحساء",
+      "proposed_slug": "oven-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة بوتاجازات",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة بوتاجازات في الأحساء",
+      "proposed_slug": "stove-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    },
+    {
+      "service": "صيانة نشافات",
+      "exists": "no",
+      "post_id": "",
+      "decision": "create_draft",
+      "existing_status": "",
+      "existing_slug": "",
+      "existing_title": "",
+      "focus_keyword": "صيانة نشافات في الأحساء",
+      "proposed_slug": "dryer-maintenance-ahsa",
+      "match_reason": "",
+      "notes": "Missing Ahsa appliance page; draft only ≥1500 words."
+    }
+  ]
+}
