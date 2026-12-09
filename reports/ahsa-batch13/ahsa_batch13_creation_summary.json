@@ -1,0 +1,16 @@
+{
+  "auth_user": "cursor",
+  "drafted": 7,
+  "skipped": 0,
+  "word_counts": {
+    "appliance-maintenance-ahsa": 1586,
+    "washer-maintenance-ahsa": 1572,
+    "fridge-maintenance-ahsa": 1569,
+    "microwave-maintenance-ahsa": 1594,
+    "oven-maintenance-ahsa": 1569,
+    "stove-maintenance-ahsa": 1591,
+    "dryer-maintenance-ahsa": 1588
+  },
+  "min_words": 1569,
+  "max_words": 1594
+}
